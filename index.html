@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selector Landing</title>
+  <meta name="description" content="Промо-лендинг с бонусами, играми, ставками и промокодом." />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="container">
+        <div class="header__inner">
+          <a href="#" class="header__logo logo" aria-label="Главная">
+            <img src="img/logo.svg" alt="Selector" class="logo__img" />
+          </a>
+
+          <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <nav class="header__nav nav" aria-label="Основная навигация">
+            <ul class="nav__list">
+              <li class="nav__item"><a href="#offer" class="nav__link">Бонусы</a></li>
+              <li class="nav__item"><a href="#games" class="nav__link">Игры</a></li>
+              <li class="nav__item"><a href="#sports" class="nav__link">Спорт</a></li>
+              <li class="nav__item"><a href="#payments" class="nav__link">Платежи</a></li>
+              <li class="nav__item"><a href="#faq" class="nav__link">FAQ</a></li>
+            </ul>
+          </nav>
+
+          <div class="header__actions">
+            <a href="#" class="button button--ghost">Войти</a>
+            <a href="#" class="button button--primary">Регистрация</a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <aside class="sidebar live-feed" aria-label="Последние выигрыши">
+        <div class="sidebar__box">
+          <div class="live-feed__header">
+            <h2 class="live-feed__title">Сейчас выигрывают</h2>
+            <span class="live-feed__status">Live</span>
+          </div>
+
+          <ul class="live-feed__list">
+            <li class="live-feed__item">
+              <img src="img/thumb-1.jpg" alt="" class="live-feed__thumb" />
+              <div class="live-feed__info">
+                <span class="live-feed__game">Game One</span>
+                <span class="live-feed__meta">Игрок #1234</span>
+              </div>
+              <strong class="live-feed__amount">+ 2 450 ₽</strong>
+            </li>
+
+            <li class="live-feed__item">
+              <img src="img/thumb-2.jpg" alt="" class="live-feed__thumb" />
+              <div class="live-feed__info">
+                <span class="live-feed__game">Game Two</span>
+                <span class="live-feed__meta">Игрок #5831</span>
+              </div>
+              <strong class="live-feed__amount">+ 4 120 ₽</strong>
+            </li>
+
+            <li class="live-feed__item">
+              <img src="img/thumb-3.jpg" alt="" class="live-feed__thumb" />
+              <div class="live-feed__info">
+                <span class="live-feed__game">Game Three</span>
+                <span class="live-feed__meta">Игрок #7742</span>
+              </div>
+              <strong class="live-feed__amount">+ 1 980 ₽</strong>
+            </li>
+
+            <li class="live-feed__item">
+              <img src="img/thumb-4.jpg" alt="" class="live-feed__thumb" />
+              <div class="live-feed__info">
+                <span class="live-feed__game">Game Four</span>
+                <span class="live-feed__meta">Игрок #9650</span>
+              </div>
+              <strong class="live-feed__amount">+ 6 740 ₽</strong>
+            </li>
+          </ul>
+        </div>
+      </aside>
+      <section class="hero" id="offer">
+        <div class="container">
+          <div class="hero__block">
+            <div class="hero__content">
+              <p class="hero__label">Онлайн-казино и ставки на спорт</p>
+              <h1 class="hero__title">
+                Selector — платформа для игр, бонусов и спортивных событий
+              </h1>
+              <p class="hero__text">
+                Большой выбор развлечений, быстрые выплаты, удобные платежи и
+                приветственный бонус для новых пользователей.
+              </p>
+
+              <div class="hero__promo promo-box">
+                <div class="promo-box__content">
+                  <span class="promo-box__caption">Промокод</span>
+                  <strong class="promo-box__code" id="promo-code">SELECT2026</strong>
+                </div>
+                <button class="promo-box__copy button button--secondary" type="button" data-copy-target="#promo-code">
+                  Скопировать
+                </button>
+              </div>
+
+              <div class="hero__actions">
+                <a href="#" class="button button--primary button--large">Зарегистрироваться</a>
+                <a href="#faq" class="button button--ghost button--large">Подробнее</a>
+              </div>
+
+              <ul class="hero__benefits">
+                <li class="hero__benefit">Бонус новым игрокам</li>
+                <li class="hero__benefit">Быстрые платежи</li>
+                <li class="hero__benefit">Поддержка 24/7</li>
+              </ul>
+            </div>
+
+            <div class="hero__visual">
+              <div class="hero__cards">
+                <article class="hero-card">
+                  <img src="img/hero-2.jpg" alt="Промо-изображение" class="hero-card__image" />
+                </article>
+                <article class="hero-card">
+                  <img src="img/hero-3.jpg" alt="Промо-изображение" class="hero-card__image" />
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="brands" aria-label="Партнеры">
+        <div class="container">
+          <ul class="brands__list">
+            <li class="brands__item"><img src="img/brand-1.svg" alt="Brand 1" /></li>
+            <li class="brands__item"><img src="img/brand-2.svg" alt="Brand 2" /></li>
+            <li class="brands__item"><img src="img/brand-3.svg" alt="Brand 3" /></li>
+            <li class="brands__item"><img src="img/brand-4.svg" alt="Brand 4" /></li>
+            <li class="brands__item"><img src="img/brand-5.svg" alt="Brand 5" /></li>
+            <li class="brands__item"><img src="img/brand-6.svg" alt="Brand 6" /></li>
+          </ul>
+        </div>
+      </section>
+      <section class="promo-banner promo-banner--blue" id="games">
+        <div class="container">
+          <div class="promo-banner__inner">
+            <div class="promo-banner__content">
+              <h2 class="promo-banner__title">
+                Селектор — бесконечный выбор игр и больше шансов на победу
+              </h2>
+              <ul class="promo-banner__features">
+                <li>Новинки</li>
+                <li>Слоты</li>
+                <li>Live-казино</li>
+                <li>Настольные игры</li>
+              </ul>
+              <a href="#" class="button button--primary">Зарегистрироваться</a>
+            </div>
+
+            <div class="promo-banner__media">
+              <img src="img/banner-games.png" alt="Игры и бонусы" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="promo-banner promo-banner--green" id="sports">
+        <div class="container">
+          <div class="promo-banner__inner">
+            <div class="promo-banner__content">
+              <h2 class="promo-banner__title">
+                Твой билет в мир больших событий: смотри, делай ставки, выигрывай
+              </h2>
+              <ul class="promo-banner__features">
+                <li>Спорт</li>
+                <li>Киберспорт</li>
+                <li>Live-ставки</li>
+                <li>Удобные коэффициенты</li>
+              </ul>
+              <a href="#" class="button button--primary">Зарегистрироваться</a>
+            </div>
+
+            <div class="promo-banner__media">
+              <img src="img/banner-sports.png" alt="Ставки и спорт" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="payments" id="payments">
+        <div class="container">
+          <div class="payments__inner">
+            <div class="payments__visual">
+              <img src="img/payments-cards.png" alt="Платежные карты и кошельки" />
+            </div>
+
+            <div class="payments__content">
+              <h2 class="section-title">
+                Играйте уверенно с широким выбором крипто- и денежных валют
+              </h2>
+              <p class="section-text">
+                Пополняйте счет и выводите средства удобным способом. Доступны
+                популярные платежные решения, понятный интерфейс и быстрые операции.
+              </p>
+              <a href="#" class="button button--primary">Регистрация</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="vip">
+        <div class="container">
+          <div class="vip__grid">
+            <div class="vip__content">
+              <h2 class="section-title">
+                Делайте больше ставок, и ваше вознаграждение как игрока Selector VIP-Club будет расти
+              </h2>
+              <p class="section-text">
+                Специальные предложения, персональные бонусы, дополнительные
+                преимущества и привилегии для активных пользователей.
+              </p>
+              <a href="#" class="button button--primary">Получить VIP-статус</a>
+            </div>
+
+            <div class="vip__list">
+              <article class="benefit-card">
+                <h3 class="benefit-card__title">Еженедельные бонусы</h3>
+                <p class="benefit-card__text">
+                  Заглушка текста о регулярных акциях, промокодах и начислениях.
+                </p>
+              </article>
+
+              <article class="benefit-card">
+                <h3 class="benefit-card__title">VIP-менеджер</h3>
+                <p class="benefit-card__text">
+                  Заглушка текста о персональном сопровождении и поддержке.
+                </p>
+              </article>
+
+              <article class="benefit-card">
+                <h3 class="benefit-card__title">Быстрые выплаты</h3>
+                <p class="benefit-card__text">
+                  Заглушка текста о сокращенном времени обработки заявок.
+                </p>
+              </article>
+
+              <article class="benefit-card">
+                <h3 class="benefit-card__title">Бонусы на мероприятия</h3>
+                <p class="benefit-card__text">
+                  Заглушка текста о специальных наградах и эксклюзивных акциях.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="support">
+        <div class="container">
+          <div class="support__inner">
+            <div class="support__content">
+              <h2 class="section-title">Наша служба поддержки говорит на вашем языке</h2>
+              <p class="section-text">
+                Команда специалистов поможет с регистрацией, промокодом,
+                платежами, бонусами и любыми вопросами по платформе.
+              </p>
+            </div>
+
+            <div class="support__chat chat-widget">
+              <div class="chat-widget__header">
+                <span class="chat-widget__brand">selector</span>
+                <span class="chat-widget__status">online</span>
+              </div>
+
+              <div class="chat-widget__body">
+                <div class="chat-widget__message chat-widget__message--incoming">
+                  How can we help?
+                </div>
+
+                <form class="chat-widget__form" action="#">
+                  <label class="chat-widget__field">
+                    <span class="chat-widget__label">Имя</span>
+                    <input type="text" name="name" placeholder="Ваше имя" />
+                  </label>
+
+                  <label class="chat-widget__field">
+                    <span class="chat-widget__label">Email</span>
+                    <input type="email" name="email" placeholder="example@mail.com" />
+                  </label>
+
+                  <label class="chat-widget__field">
+                    <span class="chat-widget__label">Сообщение</span>
+                    <textarea name="message" rows="4" placeholder="Напишите вопрос"></textarea>
+                  </label>
+
+                  <button type="submit" class="button button--primary button--full">
+                    Отправить
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="live-table">
+        <div class="container">
+          <div class="section-heading">
+            <h2 class="section-title">Следите за ставками, которые делают прямо сейчас</h2>
+            <p class="section-text">
+              Таблица с примерами активности, коэффициентов, сумм ставок и возможных выигрышей.
+            </p>
+          </div>
+
+          <div class="live-table__wrap">
+            <div class="live-table__head">
+              <div>Игра</div>
+              <div>Пользователь</div>
+              <div>Ставка</div>
+              <div>Коэфф.</div>
+              <div>Выигрыш</div>
+            </div>
+
+            <div class="live-table__body">
+              <div class="live-table__row">
+                <div>Match 1</div>
+                <div>User 1024</div>
+                <div>25.00 ₽</div>
+                <div>x1.72</div>
+                <div>43.00 ₽</div>
+              </div>
+
+              <div class="live-table__row">
+                <div>Match 2</div>
+                <div>User 8451</div>
+                <div>40.00 ₽</div>
+                <div>x2.05</div>
+                <div>82.00 ₽</div>
+              </div>
+
+              <div class="live-table__row">
+                <div>Match 3</div>
+                <div>User 2220</div>
+                <div>10.00 ₽</div>
+                <div>x3.11</div>
+                <div>31.10 ₽</div>
+              </div>
+
+              <div class="live-table__row">
+                <div>Match 4</div>
+                <div>User 9003</div>
+                <div>80.00 ₽</div>
+                <div>x1.28</div>
+                <div>102.40 ₽</div>
+              </div>
+
+              <div class="live-table__row">
+                <div>Match 5</div>
+                <div>User 1128</div>
+                <div>55.00 ₽</div>
+                <div>x1.93</div>
+                <div>106.15 ₽</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="community">
+        <div class="container">
+          <div class="community__inner">
+            <div class="community__media">
+              <img src="img/community.png" alt="Сообщество игроков" />
+            </div>
+
+            <div class="community__content">
+              <h2 class="section-title">Присоединяйтесь к лучшему сообществу игроков</h2>
+              <p class="section-text">
+                Новости, розыгрыши, события, полезные обновления и общение с теми,
+                кто любит бонусы, игры и спортивные ставки.
+              </p>
+              <a href="#" class="button button--primary">Присоединиться к сообществу</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="faq" id="faq">
+        <div class="container">
+          <div class="faq__grid">
+            <div class="faq__intro">
+              <h2 class="section-title">Все еще остались вопросы?</h2>
+              <a href="#" class="button button--primary">Читать наши руководства</a>
+            </div>
+
+            <div class="faq__items">
+              <article class="faq-item is-open">
+                <button class="faq-item__button" type="button" aria-expanded="true">
+                  <span>Что нужно знать перед регистрацией?</span>
+                  <span class="faq-item__icon"></span>
+                </button>
+                <div class="faq-item__content">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item">
+                <button class="faq-item__button" type="button" aria-expanded="false">
+                  <span>Насколько быстро выводятся средства?</span>
+                  <span class="faq-item__icon"></span>
+                </button>
+                <div class="faq-item__content">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item">
+                <button class="faq-item__button" type="button" aria-expanded="false">
+                  <span>Безопасно ли использовать сервис?</span>
+                  <span class="faq-item__icon"></span>
+                </button>
+                <div class="faq-item__content">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item">
+                <button class="faq-item__button" type="button" aria-expanded="false">
+                  <span>Какие бонусы доступны новым игрокам?</span>
+                  <span class="faq-item__icon"></span>
+                </button>
+                <div class="faq-item__content">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item">
+                <button class="faq-item__button" type="button" aria-expanded="false">
+                  <span>Что такое промокод Selector?</span>
+                  <span class="faq-item__icon"></span>
+                </button>
+                <div class="faq-item__content">
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__top">
+          <nav class="footer__nav" aria-label="Навигация в подвале">
+            <ul class="footer__nav-list">
+              <li><a href="#">Главная</a></li>
+              <li><a href="#">Бонусы</a></li>
+              <li><a href="#">Игры</a></li>
+              <li><a href="#">Ставки</a></li>
+              <li><a href="#">Платежи</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </nav>
+
+          <ul class="footer__socials">
+            <li><a href="#" aria-label="Telegram">TG</a></li>
+            <li><a href="#" aria-label="Instagram">IG</a></li>
+            <li><a href="#" aria-label="YouTube">YT</a></li>
+            <li><a href="#" aria-label="Discord">DS</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__middle">
+          <p class="footer__disclaimer">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Est labore nulla commodi inventore dicta porro
+            suscipit perspiciatis praesentium adipisci enim consequuntur fuga ex a deleniti esse quas, numquam libero
+            ratione.
+          </p>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__copy">© 2026 Selector Landing. Все права защищены.</p>
+
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script src=js/script.js"></script>
+</body>
+
+</html>
