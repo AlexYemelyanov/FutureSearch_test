@@ -3,6 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initPromoCopy();
   initFaqAccordion();
   initChatForm();
+  initModal();
 });
 
 function initMobileMenu() {
@@ -247,3 +248,109 @@ function initChatForm() {
     }, 2500);
   });
 }
+
+function initModal() {
+  const openButtons = document.querySelectorAll('[data-modal-open]');
+  const closeButtons = document.querySelectorAll('[data-modal-close]');
+  const modals = document.querySelectorAll('.modal');
+
+  if (!openButtons.length || !modals.length) {
+    return;
+  }
+
+  const closeAllModals = () => {
+    modals.forEach((modal) => {
+      modal.classList.remove('is-open');
+      modal.setAttribute('aria-hidden', 'true');
+    });
+
+    document.body.classList.remove('modal-open');
+  };
+
+  const openModal = (modalId) => {
+    const modal = document.getElementById(modalId);
+
+    if (!modal) {
+      return;
+    }
+
+    closeAllModals();
+
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('modal-open');
+
+    const firstInput = modal.querySelector('input, textarea, button');
+    if (firstInput) {
+      setTimeout(() => {
+        firstInput.focus();
+      }, 50);
+    }
+  };
+
+  openButtons.forEach((button) => {
+    button.addEventListener('click', (event) => {
+      event.preventDefault();
+      const modalId = button.getAttribute('data-modal-open');
+
+      if (!modalId) {
+        return;
+      }
+
+      openModal(modalId);
+    });
+  });
+
+  closeButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+      closeAllModals();
+    });
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      closeAllModals();
+    }
+  });
+
+  modals.forEach((modal) => {
+    const form = modal.querySelector('.modal-form');
+
+    if (!form) {
+      return;
+    }
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+
+      const submitButton = form.querySelector('button[type="submit"]');
+      const existingMessage = form.querySelector('.form-message');
+
+      if (existingMessage) {
+        existingMessage.remove();
+      }
+
+      const message = document.createElement('div');
+      message.className = 'form-message';
+      message.textContent = 'Форма отправлена. Это демонстрационный режим.';
+      message.style.marginTop = '8px';
+      message.style.fontSize = '14px';
+      message.style.color = '#40db75';
+
+      if (submitButton) {
+        submitButton.insertAdjacentElement('afterend', message);
+      } else {
+        form.appendChild(message);
+      }
+
+      form.reset();
+
+      setTimeout(() => {
+        message.remove();
+        closeAllModals();
+      }, 1600);
+    });
+  });
+}
+
+console.log('Load');

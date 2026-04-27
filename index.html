@@ -36,7 +36,7 @@
 
           <div class="header__actions">
             <a href="#" class="button button--ghost">Войти</a>
-            <a href="#" class="button button--primary">Регистрация</a>
+            <a href="#" class="button button--primary" data-modal-open="register-modal">Регистрация</a>
           </div>
         </div>
       </div>
@@ -112,7 +112,7 @@
               </div>
 
               <div class="hero__actions">
-                <a href="#" class="button button--primary button--large">Зарегистрироваться</a>
+                <a href="#" class="button button--primary button--large" data-modal-open="register-modal">Зарегистрироваться</a>
                 <a href="#faq" class="button button--ghost button--large">Подробнее</a>
               </div>
 
@@ -161,7 +161,7 @@
                 <li>Live-казино</li>
                 <li>Настольные игры</li>
               </ul>
-              <a href="#" class="button button--primary">Зарегистрироваться</a>
+              <a href="#" class="button button--primary" data-modal-open="register-modal">Зарегистрироваться</a>
             </div>
 
             <div class="promo-banner__media">
@@ -183,7 +183,7 @@
                 <li>Live-ставки</li>
                 <li>Удобные коэффициенты</li>
               </ul>
-              <a href="#" class="button button--primary">Зарегистрироваться</a>
+              <a href="#" class="button button--primary" data-modal-open="register-modal">Зарегистрироваться</a>
             </div>
 
             <div class="promo-banner__media">
@@ -207,7 +207,7 @@
                 Пополняйте счет и выводите средства удобным способом. Доступны
                 популярные платежные решения, понятный интерфейс и быстрые операции.
               </p>
-              <a href="#" class="button button--primary">Регистрация</a>
+              <a href="#" class="button button--primary" data-modal-open="register-modal">Регистрация</a>
             </div>
           </div>
         </div>
@@ -230,28 +230,28 @@
               <article class="benefit-card">
                 <h3 class="benefit-card__title">Еженедельные бонусы</h3>
                 <p class="benefit-card__text">
-                  Заглушка текста о регулярных акциях, промокодах и начислениях.
+                  Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusamus ducimus doloribus praesentium quos. Laudantium assumenda cumque suscipit ipsam, doloremque quod deserunt tenetur? Perspiciatis maxime dignissimos atque voluptates! Nihil, aliquid nesciunt.
                 </p>
               </article>
 
               <article class="benefit-card">
                 <h3 class="benefit-card__title">VIP-менеджер</h3>
                 <p class="benefit-card__text">
-                  Заглушка текста о персональном сопровождении и поддержке.
+                 Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, officiis! Voluptas illum iste sapiente. Velit laboriosam a officiis iusto, doloremque molestias ad tempore temporibus quos eos deserunt quisquam perferendis iste.
                 </p>
               </article>
 
               <article class="benefit-card">
                 <h3 class="benefit-card__title">Быстрые выплаты</h3>
                 <p class="benefit-card__text">
-                  Заглушка текста о сокращенном времени обработки заявок.
+                 Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora saepe earum maiores consequatur dolore reiciendis deleniti unde? Cupiditate, laboriosam voluptatibus. Quibusdam dolores, odio animi atque molestiae optio repellendus praesentium necessitatibus.
                 </p>
               </article>
 
               <article class="benefit-card">
                 <h3 class="benefit-card__title">Бонусы на мероприятия</h3>
                 <p class="benefit-card__text">
-                  Заглушка текста о специальных наградах и эксклюзивных акциях.
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sequi quaerat quo nulla, quos maiores laborum officiis voluptate veritatis commodi sit neque ea doloribus adipisci, dolores libero veniam accusamus delectus tempora.
                 </p>
               </article>
             </div>
@@ -502,7 +502,65 @@
     </footer>
 
   </div>
-  <script src=js/script.js"></script>
+
+  <div class="modal" id="register-modal" aria-hidden="true">
+  <div class="modal__overlay" data-modal-close></div>
+
+  <div
+    class="modal__dialog"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="register-modal-title"
+  >
+    <button
+      class="modal__close"
+      type="button"
+      aria-label="Закрыть окно"
+      data-modal-close
+    >
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="modal__content">
+      <p class="modal__label">Быстрая регистрация</p>
+      <h2 class="modal__title" id="register-modal-title">
+        Создайте аккаунт и получите бонус
+      </h2>
+      <p class="modal__text">
+        Заполните форму, чтобы начать пользоваться платформой и активировать приветственный промокод.
+      </p>
+
+      <form class="modal-form" action="#">
+        <label class="modal-form__field">
+          <span class="modal-form__label">Имя</span>
+          <input type="text" name="name" placeholder="Ваше имя" required />
+        </label>
+
+        <label class="modal-form__field">
+          <span class="modal-form__label">Email</span>
+          <input type="email" name="email" placeholder="example@mail.com" required />
+        </label>
+
+        <label class="modal-form__field">
+          <span class="modal-form__label">Телефон</span>
+          <input type="tel" name="phone" placeholder="+7 (999) 999-99-99" required />
+        </label>
+
+        <label class="modal-form__field">
+          <span class="modal-form__label">Промокод</span>
+          <input type="text" name="promo" value="SELECT2026" />
+        </label>
+
+        <button type="submit" class="button button--primary button--full data-modal-open="register-modal"">
+          Зарегистрироваться
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+  <script src="js/script.js"></script>
 </body>
 
 </html>
